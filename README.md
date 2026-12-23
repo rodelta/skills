@@ -26,6 +26,11 @@ One skill only: `vpx skills add rodelta/skills --skill garden`.
 - **[brief](./skills/brief/SKILL.md)**: High-level summary of the work and the code decisions behind it for users and agents.
 - **[refine](./skills/refine/SKILL.md)**: Iteratively removes indirection and simplifies, one finding at a time, until nothing is left to take away.
 
+### Visuals
+
+- **[diagram](./skills/diagram/SKILL.md)**: Clean diagrams as D2 source compiled to a committed SVG. Needs `d2`.
+- **[plot](./skills/plot/SKILL.md)**: Clean data charts as a Vega-Lite spec compiled to a committed SVG. Needs `node`, `resvg`.
+
 ## Dev
 
 ```bash

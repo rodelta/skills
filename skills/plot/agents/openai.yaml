@@ -1,0 +1,3 @@
+interface:
+  display_name: "Plot"
+  short_description: "Plot a clean chart as Vega-Lite compiled to SVG"

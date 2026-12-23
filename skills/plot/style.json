@@ -1,0 +1,45 @@
+{
+  "background": "#ffffff",
+  "font": "Helvetica, Arial, sans-serif",
+  "view": { "stroke": null },
+  "mark": { "color": "#1f3fbf" },
+  "bar": { "cornerRadiusEnd": 3 },
+  "line": { "strokeWidth": 2 },
+  "point": { "size": 64, "filled": true, "opacity": 1 },
+  "text": { "color": "#666666", "fontSize": 12 },
+  "range": {
+    "category": [
+      "#1f3fbf",
+      "#eb6834",
+      "#1baf7a",
+      "#eda100",
+      "#e87ba4",
+      "#008300",
+      "#6250d6",
+      "#e34948"
+    ],
+    "highlight": ["#1f3fbf", "#c4c9d9"]
+  },
+  "axis": {
+    "labelColor": "#444444",
+    "labelFontSize": 13,
+    "titleColor": "#666666",
+    "titleFontSize": 12,
+    "titleFontWeight": "normal",
+    "domain": false,
+    "ticks": false,
+    "gridColor": "#eeeeee"
+  },
+  "axisQuantitative": { "grid": true },
+  "axisDiscrete": { "grid": false },
+  "axisY": { "labelPadding": 8 },
+  "legend": { "orient": "top", "labelColor": "#444444", "labelFontSize": 12, "title": null },
+  "title": {
+    "anchor": "start",
+    "fontSize": 15,
+    "fontWeight": "normal",
+    "color": "#222222",
+    "subtitleColor": "#888888",
+    "offset": 12
+  }
+}
