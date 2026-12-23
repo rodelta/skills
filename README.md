@@ -17,6 +17,8 @@ One skill only: `vpx skills add rodelta/skills --skill garden`.
 ## User-invoked
 
 - **[reimagine](./skills/reimagine/SKILL.md)**: Rethinks a part of the codebase from first principles, compatibility broken, into a proposal. Needs `codebase-design`.
+- **[outline](./skills/outline/SKILL.md)**: Maps or visualizes the edges of an issue across its relevant dimensions, internals filtered out.
+- **[task](./skills/task/SKILL.md)**: Writes a TASK.md, a self-contained plan a fresh agent can implement cold.
 
 ## Model-invoked
 

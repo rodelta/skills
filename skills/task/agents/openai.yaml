@@ -1,0 +1,5 @@
+interface:
+  display_name: "Task"
+  short_description: "Plan a task for a fresh agent to implement"
+policy:
+  allow_implicit_invocation: false

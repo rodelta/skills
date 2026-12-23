@@ -1,0 +1,5 @@
+interface:
+  display_name: "Outline"
+  short_description: "Map the edges of an issue, internals filtered out"
+policy:
+  allow_implicit_invocation: false
